@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the City of Cindy, proud winner of the 2025 City of the Year award. Explore our vibrant community, innovative spirit, and commitment to excellence in urban living.">
+    <meta name="keywords" content="City of Cindy, City of the Year, Cindy tourism, Cindy travel, Cindy attractions, Cindy community, award-winning city, best cities, urban development, city events">
+    <!-- Font awesome -->
+    <script src="https://kit.fontawesome.com/64038fda00.js" crossorigin="anonymous"></script>
+    <!-- Tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <title>City of Cindy | City of the Year</title>
+</head>
+
+<body class="bg-[url(./img/img-hero.jpg)] bg-fixed">
+    <header class="relative z-10">
+        <div id="secondary-navbar" class="flex bg-rose-700 items-center">
+            <div id="logo" class="bg-black/20 xl:py-8 xl:px-12 px-8 lg:py-6 py-4 min-w-70">
+                <a class="text-white text-2xl font-bold inline focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-6" href="">
+                    <img class="w-12 inline mr-5 xl:float-none float-left" src="img/logo.png" alt="Black shield logo with white letter C">Cindy</a>
+                <span class="text-white/50 text-sm font-thin p-2 hidden xl:inline">|</span>
+                <p class="text-white uppercase text-xs xl:inline ">City of the year 2025</p>
+            </div>
+            <div id="social-media" class="text-white lg:text-2xl text-xl hover:text-white/50 xl:mx-10 ml-5 xl:text-3xl hidden md:block">
+                <a class="hover:text-white transition-[color] duration-300 float-left p-1 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href=""><i class="fa-brands fa-square-facebook"></i></a>
+                <a class="hover:text-white transition-[color] duration-300 float-left p-1 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href=""><i class="fa-brands fa-square-instagram"></i></a>
+                <a class="hover:text-white transition-[color] duration-300 float-left p-1 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href=""><i class="fa-brands fa-square-pinterest"></i></a>
+                <a class="hover:text-white transition-[color] duration-300 float-left p-1 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href=""><i class="fa-brands fa-square-x-twitter"></i></a>
+            </div>
+            <ul class="text-white uppercase text-xs/10 flex-auto text-right lg:pr-0 pr-8 hidden md:block">
+                <li class="inline"><a class="hover:underline focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-5" href="">Support</a><span class="text-white/40 text-xl font-thin p-2">|</span></li>
+                <li class="inline"><a class="hover:underline focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-5" href="">FAQ</a><span class="text-white/40 text-xl font-thin p-2">|</span></li>
+                <li class="inline"><a class="hover:underline focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-5" href="">History</a></li>
+            </ul>
+            <div id="search-bar" class="hidden lg:block xl:ml-10 ml-5 xl:pr-12 pr-8">
+                <form action="">
+                    <label for="search" class="w-0 h-0 block overflow-hidden">Search</label>
+                    <input type="text" name="search" id="search" placeholder="Search..." class="border text-sm border-white/40 xl:p-3 p-2 placeholder:text-white/80 outline-none text-white focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4">
+                    <button type="submit" class="bg-stone-800 border border-stone-800 text-white font-bold uppercase text-sm xl:p-3 p-2 relative cursor-pointer
+                        after:content-[''] after:block after:absolute after:w-full after:h-px after:opacity-0 after:bg-white after:left-0 after:bottom-0 
+                        hover:bg-black transition-[background-color] duration-300 hover:after:opacity-100 after:duration-300 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4">Search</button>
+                </form>
+            </div>
+        </div>
+        <div id="main-navbar" class="bg-white lg:block hidden">
+            <nav class="max-w-7xl m-auto xl:px-12 px-8">
+                <ul>
+                    <li class="inline-block mr-7 relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white xl:after:-bottom-1/12 after:-bottom-1/6 after:left-1/2 after:-translate-x-1/2 after:duration-300">
+                        <a class="block xl:py-6 py-3 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">Home</a>
+                    </li>
+                    <li class="inline-block mr-7 relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-bottom-6 after:left-1/2 after:-translate-x-1/2 after:opacity-0 after:duration-300
+                        hover:after:-bottom-1/10 xl:hover:after:-bottom-1/12 hover:after:opacity-100">
+                        <a class="block xl:pt-6 xl:pb-4 pt-4 pb-2 xl:border-b-8 border-b-6 border-b-yellow-500 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">For Residents</a>
+                    </li>
+                    <li class="inline-block mr-7 relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-bottom-6 after:left-1/2 after:-translate-x-1/2 after:opacity-0 after:duration-300
+                        hover:after:-bottom-1/12 hover:after:opacity-100"><a class="block xl:pt-6 xl:pb-4 pt-4 pb-2 xl:border-b-8 border-b-6 border-b-green-500 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">For Visitors</a></li>
+                    <li class="inline-block mr-7 relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-bottom-6 after:left-1/2 after:-translate-x-1/2 after:opacity-0 after:duration-300
+                        hover:after:-bottom-1/12 hover:after:opacity-100"><a class="block xl:pt-6 xl:pb-4 pt-4 pb-2 xl:border-b-8 border-b-6 border-b-blue-500 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">For Business</a></li>
+                    <li class="inline-block mr-7 relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-bottom-6 after:left-1/2 after:-translate-x-1/2 after:opacity-0 after:duration-300
+                        hover:after:-bottom-1/6 xl:hover:after:-bottom-1/12 hover:after:opacity-100"><a class="block  xl:py-6 py-3 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">News</a></li>
+                    <li class="inline-block mr-7 relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-bottom-6 after:left-1/2 after:-translate-x-1/2 after:opacity-0 after:duration-300
+                        hover:after:-bottom-1/6 xl:hover:after:-bottom-1/12 hover:after:opacity-100"><a class="block  xl:py-6 py-3 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div id="mobile-nav" tabindex="0" class="hidden bg-white fixed z-100 top-0 bottom-0 left-0 right-0 p-[7vw]">
+            <div id="mobile-search-bar">
+                <form action="" class="flex mb-15">
+                    <label for="mobile-search" class="w-0 h-0 block overflow-hidden">Search</label>
+                    <input type="text" name="mobile-search" id="mobile-search" placeholder="Search..." class="border text-sm border-black/10 p-3 placeholder:text-black/50 outline-none flex-auto focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4">
+                    <button type="submit" class="bg-stone-800 border border-stone-800 text-white font-bold uppercase text-sm p-3 relative cursor-pointer
+                        after:content-[''] after:block after:absolute after:w-full after:h-px after:opacity-0 after:bg-white after:left-0 after:bottom-0 
+                        hover:bg-black transition-[background-color] duration-300 hover:after:opacity-100 after:duration-300 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4">Search</button>
+                </form>
+            </div>
+            <nav>
+                <ul>
+                    <li class="relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-left-2 after:top-1/2 after:-translate-y-1/2 after:duration-300">
+                        <a class="text-3xl block p-3 pl-5 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">Home</a>
+                    </li>
+                    <li class="relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-left-6 after:top-1/2 after:-translate-y-1/2 after:opacity-0 after:duration-300
+                       hover:after:-left-2 hover:after:opacity-100">
+                        <a class="text-3xl block p-3 border-l-7 border-l-yellow-500 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">For Residents</a>
+                    </li>
+                    <li class="relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-left-6 after:top-1/2 after:-translate-y-1/2 after:opacity-0 after:duration-300
+                       hover:after:-left-2 hover:after:opacity-100"><a class="text-3xl p-3 block border-l-7 border-l-green-500 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">For Visitors</a></li>
+                    <li class="relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-left-6 after:top-1/2 after:-translate-y-1/2 after:opacity-0 after:duration-300
+                       hover:after:-left-2 hover:after:opacity-100"><a class="text-3xl p-3 block border-l-7 border-l-blue-500 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">For Business</a></li>
+                    <li class="relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-left-6 after:top-1/2 after:-translate-y-1/2 after:opacity-0 after:duration-300
+                        hover:after:-left-2 hover:after:opacity-100"><a class="text-3xl block p-3 pl-5 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">News</a></li>
+                    <li class="relative after:content-[''] after:size-3 after:absolute after:bg-black 
+                        after:rounded-full after:border-2 after:border-white after:-left-6 after:top-1/2 after:-translate-y-1/2 after:opacity-0 after:duration-300
+                        hover:after:-left-2 hover:after:opacity-100""><a
+                            class=" text-3xl block p-3 pl-5 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2" href="">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+            <button type="button" onclick="showMobileNav()" class="fixed bottom-0 left-1/2 -translate-x-1/2 bg-black text-white p-3 z-10 cursor-pointer lg:hidden focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <button type="button" onclick="showMobileNav()" class="fixed bottom-0 left-1/2 -translate-x-1/2 bg-black text-white p-3 z-10 cursor-pointer lg:hidden focus:outline-dashed focus:outline-2 focus:outline-stone-400 focus:outline-offset-4">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+    </header>
+    <main>
+        <section id="hero" class="xl:py-25 lg:py-20 py-15 relative after:content-[''] after:absolute after:h-full after:w-full after:bg-black/80 after:top-0 after:left-0 ">
+            <div class="max-w-7xl m-auto xl:px-12 px-8 text-white z-1 relative">
+                <div class="lg:flex justify-between items-end lg:mb-20 mb-10">
+                    <h1 class="xl:text-7xl/20 lg:text-6xl/17 md:text-5xl/15 text-4xl/10 font-bold lg:w-100 lg:mb-0 mb-10">A
+                        vibrant, welcoming, green city</h1>
+                    <p class="xl:text-xl/8 text-lg/7 xl:w-120 lg:w-130 first-letter:text-5xl first-letter:border xl:first-letter:p-5  xl:first-letter:pl-7 xl:first-letter:pr-7 first-letter:p-4 first-letter:pl-6 first-letter:pr-6 first-letter:float-left first-letter:mr-3 first-letter:font-light">
+                        This is your world. Just let these leaves jump off the
+                        brush The man who does the best job is the one
+                        who is happy at his job.
+                        Isn’t that fantastic? You have to allow the paint to break to make it beautiful.</p>
+                </div>
+                <div class="lg:flex gap-7">
+                    <div class="bg-neutral-700/70 lg:p-7 p-5 lg:mb-0 mb-5">
+                        <h2 class="xl:text-5xl lg:text-4xl text-3xl font-bold lg:mb-8 mb-4">For Residents</h2>
+                        <p class="mb-6">This present moment is perfect simply due to the fact you’re experiencing it. You
+                            can get away with a lot.</p>
+                        <a href="" class="uppercase text-xs font-bold border px-6 py-3 relative after:content-[''] after:block after:absolute after:w-full after:h-px after:opacity-100 after:bg-white after:left-0 after:bottom-0 
+                          hover:after:opacity-0 after:duration-300 focus:outline-dashed focus:outline-2 focus:outline-white focus:outline-offset-4">More info</a>
+                    </div>
+                    <div class="bg-neutral-700/70 lg:p-7 p-5 lg:mb-0 mb-5">
+                        <h2 class="xl:text-5xl lg:text-4xl text-3xl font-bold lg:mb-8 mb-4">For Visitors</h2>
+                        <p class="mb-6">This present moment is perfect simply due to the fact you’re experiencing it. You
+                            can get away with a lot.</p>
+                        <a href="" class="uppercase text-xs font-bold border px-6 py-3 relative after:content-[''] after:block after:absolute after:w-full after:h-px after:opacity-100 after:bg-white after:left-0 after:bottom-0 
+                          hover:after:opacity-0 after:duration-300 focus:outline-dashed focus:outline-2 focus:outline-white focus:outline-offset-4">More info</a>
+                    </div>
+                    <div class="bg-neutral-700/70 lg:p-7 p-5 lg:mb-0 mb-5">
+                        <h2 class="xl:text-5xl lg:text-4xl text-3xl font-bold lg:mb-8 mb-4">For Business</h2>
+                        <p class="mb-6">This present moment is perfect simply due to the fact you’re experiencing it. You
+                            can get away with a lot.</p>
+                        <a href="" class="uppercase text-xs font-bold border px-6 py-3 relative after:content-[''] after:block after:absolute after:w-full after:h-px after:opacity-100 after:bg-white after:left-0 after:bottom-0 
+                          hover:after:opacity-0 after:duration-300 focus:outline-dashed focus:outline-2 focus:outline-white focus:outline-offset-4">More info</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="mayor" class="xl:py-25 lg:py-20 py-15 bg-white">
+            <div class="max-w-7xl m-auto xl:px-12 px-8 relative md:flex lg:items-center gap-7">
+                <div id="mayor-img-container" class="xl:flex-2 lg:w-350 md:w-600 w-full">
+                    <img src="img/img-mayor.jpg" class="w-full" alt="Professionally dressed person standing in office with bookshelves and desk">
+                    <div class="bg-rose-700 p-6 text-center">
+                        <p class="xl:text-3xl text-2xl font-bold text-white xl:mb-2">Michelle House</p>
+                        <p class="text-white">Mayor of the City of Cindy</p>
+                    </div>
+                </div>
+                <div id="mayor-info-container" class="xl:flex-3 md:mt-0 mt-10">
+                    <h3 class="xl:text-3xl lg:text-2xl text-xl font-bold text-black mb-7">88th mayor of the City of Cindy,
+                        <br class="md:block hidden">
+                        re-elected on Jun 1
+                        2019.
+                    </h3>
+                    <blockquote class="text-neutral-600 xl:text-2xl/10 lg:text-xl/8 text-lg/6 font-thin border-y-2 border-neutral-600/50 xl:py-10 xl:px-15 p-5 mb-7">
+                        &quot;This is your world. Just let these leaves jump off the brush The man who does the best job is
+                        the one who is happy at his job. Isn’t that fantastic? You have to allow the paint to break to
+                        make it beautiful. Tree trunks grow however makes them happy.&quot;
+                    </blockquote>
+                    <p class="text-neutral-600">That is when you can experience true joy, when you have no fear. We don’t
+                        really know where this
+                        goes – and I’m not sure we really care. You better get your coat out, this is going to be a cold
+                        painting. So often we avoid running water, and running water is a lot of fun. Isn’t it great to
+                        do something you can’t fail at? But they’re very easily killed. Clouds are delicate.
+                    </p>
+                    <img class="xl:h-20 h-15 mt-10" src="img/img-signature.png" alt="Signature of Michelle House">
+                </div>
+            </div>
+        </section>
+        <section id="change-perspective" class="xl:py-25 lg:py-20 py-15 relative after:content-[''] after:absolute after:h-full after:w-full after:bg-black/80 after:top-0 after:left-0 ">
+            <div class="max-w-7xl m-auto xl:px-12 px-8 text-white relative z-1">
+                <div>
+                    <h2 class="xl:text-5xl lg:text-4xl text-3xl font-bold mb-8">Change your perspectice</h2>
+                    <p class="lg:w-3/5">Just take out whatever you don’t want. It’ll change your entire perspective.
+                        This is where you take out all your hostilities and frustrations.
+                        It’s better than kicking the puppy dog around and all that so. Look at them little rascals.</p>
+                </div>
+                <div class="grid lg:grid-cols-4 sm:grid-cols-2 grid-cols-1 gap-5 mt-20 text-center">
+                    <div class="bg-neutral-700/70 p-7">
+                        <img class="xl:w-16 w-14 mb-5 m-auto" src="img/icon-ease-to-use.svg" alt="Easy to use icon">
+                        <h3 class="xl:text-2xl text-xl font-bold">Easy To Use</h3>
+                    </div>
+                    <div class="bg-neutral-700/70 p-7">
+                        <img class="xl:w-16 w-14 mb-5 m-auto" src="img/icon-lightweight.svg" alt="Lightweight icon">
+                        <h3 class="xl:text-2xl text-xl font-bold">Lightweight</h3>
+                    </div>
+                    <div class="bg-neutral-700/70 p-7">
+                        <img class="xl:w-16 w-14 mb-5 m-auto" src="img/icon-drag-and-drop.svg" alt="Drag and drop icon">
+                        <h3 class="xl:text-2xl text-xl font-bold">Drag & Drop</h3>
+                    </div>
+                    <div class="bg-neutral-700/70 p-7">
+                        <img class="xl:w-16 w-14 mb-5 m-auto" src="img/icon-customizable.svg" alt="Customizable icon">
+                        <h3 class="xl:text-2xl text-xl font-bold">Customizable</h3>
+                    </div>
+                    <div class="bg-neutral-700/70 p-7">
+                        <img class="xl:w-16 w-14 mb-5 m-auto" src="img/icon-multilingual.svg" alt="Multilingual icon">
+                        <h3 class="xl:text-2xl text-xl font-bold">Multilingual</h3>
+                    </div>
+                    <div class="bg-neutral-700/70 p-7">
+                        <img class="xl:w-16 w-14 mb-5 m-auto" src="img/icon-speedy.svg" alt="Speedy icon">
+                        <h3 class="xl:text-2xl text-xl font-bold">Speedy</h3>
+                    </div>
+                    <div class="bg-neutral-700/70 p-7">
+                        <img class="xl:w-16 w-14 mb-5 m-auto" src="img/icon-documented.svg" alt="Documented icon">
+                        <h3 class="xl:text-2xl text-xl font-bold">Documented</h3>
+                    </div>
+                    <div class="bg-neutral-700/70 p-7">
+                        <img class="xl:w-16 w-14 mb-5 m-auto" src="img/icon-accessible.svg" alt="Accessible icon">
+                        <h3 class="xl:text-2xl text-xl font-bold">Accessible</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="what-is-on" class="xl:py-25 lg:py-20 py-15 bg-stone-100">
+            <div class="max-w-7xl m-auto xl:px-12 px-8">
+                <div>
+                    <h2 class="xl:text-5xl text-4xl font-bold mb-8">What's on</h2>
+                    <p class="text-neutral-600 lg:w-3/5">This is your world. Just let these leaves jump off the brush The
+                        man
+                        who does the best job is the one who is happy at his job. Isn’t that fantastic?</p>
+                </div>
+                <div class="md:grid grid-cols-3 mt-15 gap-7">
+                    <article class="hover:shadow-2xl lg:pb-8 pb-5 md:mb-0 mb-5 duration-300">
+                        <img src="img/img-article1.jpg" alt="Person wearing a face mask outdoors in urban setting">
+                        <a class="xl:text-2xl lg:text-xl text-lg block lg:border-l-8 border-l-4 border-black/25 lg:mt-8 mt-5 xl:px-8 lg:px-5 px-3 lg:pb-8 pb-4 font-bold focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4" href="">What Virus
+                            epidemic under control</a>
+                        <time datetime="2020-6-2020" class="xl:px-10 lg:px-7 px-4 text-sm text-neutral-600">6 JUN
+                            2020</time>
+                        <p class="text-neutral-600 xl:px-10 lg:px-7 px-4 lg:mt-5 mt-3 md:mb-10 mb-3">Maybe he has a little
+                            friend that lives right
+                            over
+                            here. At home you have unlimited time. Son of a gun. And maybe a little bush lives there. A
+                            happy cloud.</p>
+                        <a href="" class="xl:px-10 lg:px-7 px-4 font-bold text-rose-700 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4"> &rarr; Continue reading...</a>
+                    </article>
+                    <article class="hover:shadow-2xl lg:pb-8 pb-5 md:mb-0 mb-5 duration-300">
+                        <img src="img/img-article2.jpg" alt="Tram number 7 to Wollishofen on a tree-lined city street in autumn">
+                        <a class="xl:text-2xl lg:text-xl text-lg block lg:border-l-8 border-l-4 border-black/25 lg:mt-8 mt-5 xl:px-8 lg:px-5 px-3 lg:pb-8 pb-4 font-bold focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4" href="">What Virus
+                            epidemic under control</a>
+                        <time datetime="2020-6-2020" class="xl:px-10 lg:px-7 px-4 text-sm text-neutral-600">6 JUN
+                            2020</time>
+                        <p class="text-neutral-600 xl:px-10 lg:px-7 px-4 lg:mt-5 mt-3 md:mb-10 mb-3">Maybe he has a little
+                            friend that lives right
+                            over
+                            here. At home you have unlimited time. Son of a gun. And maybe a little bush lives there. A
+                            happy cloud.</p>
+                        <a href="" class="xl:px-10 lg:px-7 px-4 font-bold text-rose-700 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4"> &rarr; Continue reading...</a>
+                    </article>
+                    <article class="hover:shadow-2xl lg:pb-8 pb-5 md:mb-0 mb-5 duration-300">
+                        <img src="img/img-article3.jpg" alt="Nighttime city street with Microsoft store and historic buildings">
+                        <a class="xl:text-2xl lg:text-xl text-lg block lg:border-l-8 border-l-4 border-black/25 lg:mt-8 mt-5 xl:px-8 lg:px-5 px-3 lg:pb-8 pb-4 font-bold focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4" href="">What Virus
+                            epidemic under control</a>
+                        <time datetime="2020-6-2020" class="xl:px-10 lg:px-7 px-4 text-sm text-neutral-600">6 JUN
+                            2020</time>
+                        <p class="text-neutral-600 xl:px-10 lg:px-7 px-4 lg:mt-5 mt-3 md:mb-10 mb-3">Maybe he has a little
+                            friend that lives right
+                            over
+                            here. At home you have unlimited time. Son of a gun. And maybe a little bush lives there. A
+                            happy cloud.</p>
+                        <a href="" class="xl:px-10 lg:px-7 px-4 font-bold text-rose-700 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4"> &rarr; Continue reading...</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="bg-rose-700 overflow-hidden">
+            <div class="max-w-7xl m-auto xl:px-12 px-8 sm:flex lg:flex-nowrap flex-wrap justify-between py-12 relative bg-rose-800 after:content-[''] after:absolute after:-right-full after:top-0 after:h-full after:w-full after:bg-rose-800">
+                <div>
+                    <img src="img/icon-weather.png" class="inline xl:h-12 h-10" alt="Weather icon">
+                    <p class="inline xl:text-2xl text-lg text-white xl:ml-5 ml-2"><strong>25°C</strong> / 16°C</p>
+                </div>
+                <div class="sm:mt-0 mt-10">
+                    <img src="img/icon-currency.png" class="inline xl:h-12 h-10" alt="Currency icon">
+                    <p class="inline xl:text-2xl text-lg text-white xl:ml-5 ml-2"><strong>EUR 0.868</strong> / 1 USD</p>
+                </div>
+                <div class="lg:w-auto w-full lg:mt-0 mt-10">
+                    <img src="img/icon-map.png" class="inline xl:h-12 h-10 float-left xl:mr-5 mr-3" alt="Map icon">
+
+                    <address class="inline-block text-white not-italic">1 Main Avenue, Cindy 90010, Ireland
+                    </address>
+                    <p class="block text-md text-white w-110">Monday – Friday • 9:00 – 17:00 • 800-123-1234</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-stone-200">
+        <div class="max-w-7xl m-auto xl:px-12 px-8">
+            <div class="py-10 border-b-1 border-black/25 md:flex justify-between items-center">
+                <div id="footer-logo" class="md:border-0 border-b-1 border-black/25 md:p-0 pb-5 md:m-0 mb-10">
+                    <a class="text-2xl font-bold inline focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4" href=""><img class="w-12 inline mr-5" src="img/logo-dark.png" alt="Logo featuring shield design with capital letter C">Cindy</a>
+                    <span class="text-black/50 text-sm font-thin p-2 hidden xl:inline">|</span>
+                    <p class="text-neutral-600 uppercase text-xs mt-2 xl:mt-0 block xl:inline">City of the year 2025</p>
+                </div>
+                <div id="tags" class="xl:w-3/5 md:w-2/3">
+                    <ul>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Bicycles</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Bus</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Festival</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Galleries</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Health</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Holidays</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Housing</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Living</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Museums</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Pandemic</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Real Estate</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Recycling</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Residents</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Tourism</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Town hall</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Tram</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Weater</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Events</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Visitors</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Virus</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">#Transportation</a></li>
+                        <li class="inline"><a class="bg-stone-800 text-white py-1 px-3 mb-1 inline-block hover:bg-white hover:text-black duration-300 transition-[background-color] focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-2 focus:bg-white focus:text-black focus:duration-0" href="">Waste management</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div id="copyright" class="flex justify-between items-center">
+                <p class="text-neutral-600 py-5">&copy;2025 All rights reserved by Vass</p>
+                <div id="footer-social-media" class="text-rose-800 text-2xl hover:text-rose-800/50">
+                    <a class="hover:text-rose-800 transition-[color] duration-300 float-left p-1 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4" href=""><i class="fa-brands fa-square-facebook"></i></a>
+                    <a class="hover:text-rose-800 transition-[color] duration-300 float-left p-1 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4" href=""><i class="fa-brands fa-square-instagram"></i></a>
+                    <a class="hover:text-rose-800 transition-[color] duration-300 float-left p-1 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4" href=""><i class="fa-brands fa-square-pinterest"></i></a>
+                    <a class="hover:text-rose-800 transition-[color] duration-300 float-left p-1 focus:outline-dashed focus:outline-2 focus:outline-black focus:outline-offset-4" href=""><i class="fa-brands fa-square-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
